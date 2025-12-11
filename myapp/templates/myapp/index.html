@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Final - NSL-KDD</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { 
+            background: linear-gradient(135deg, #667eea, #667eea); 
+            min-height: 100vh; 
+            padding: 50px 20px; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .main-container {
+            max-width: 1100px;
+            width: 100%;
+        }
+        .card-btn { 
+            transition: transform 0.3s, box-shadow 0.3s; 
+            height: 100%;
+            padding: 40px 20px;
+        }
+        .card-btn:hover { 
+            transform: translateY(-10px); 
+            box-shadow: 0 15px 30px rgba(0,0,0,0.3); 
+        }
+        h1 { 
+            color: white; 
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.5); 
+        }
+        footer { 
+            margin-top: 60px; 
+        }
+    </style>
+</head>
+<body>
+
+<div class="main-container container text-center">
+
+    <h1 class="mb-5 display-4">PROYECTO FINAL - SIMULACIÓN 5</h1>
+
+    <!-- FILA 1 -->
+    <div class="row justify-content-center g-4 mb-4">
+        <div class="col-md-5">
+            <a href="{% url 'codigo6' %}" class="text-decoration-none text-dark">
+                <div class="card card-btn bg-light border-0 rounded-4 shadow-sm">
+                    <h3 class="text-primary fw-bold">6. Visualización del Dataset</h3>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-md-5">
+            <a href="{% url 'codigo7' %}" class="text-decoration-none text-dark">
+                <div class="card card-btn bg-light border-0 rounded-4 shadow-sm">
+                    <h3 class="text-success fw-bold">7. División del Dataset</h3>
+                </div>
+            </a>
+        </div>
+    </div>
+
+    <!-- FILA 2 -->
+    <div class="row justify-content-center g-4">
+
+        <div class="col-md-5">
+            <a href="{% url 'codigo8' %}" class="text-decoration-none text-dark">
+                <div class="card card-btn bg-light border-0 rounded-4 shadow-sm">
+                    <h3 class="text-warning fw-bold">8. Preparación del Dataset</h3>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-md-5">
+            <a href="{% url 'codigo9' %}" class="text-decoration-none text-dark">
+                <div class="card card-btn bg-light border-0 rounded-4 shadow-sm">
+                    <h3 class="text-info fw-bold">9. Transformadores y Pipelines</h3>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-md-5 mt-4">
+            <a href="{% url 'codigo10' %}" class="text-decoration-none text-dark">
+                <div class="card card-btn bg-light border-0 rounded-4 shadow-sm">
+                    <h3 class="text-danger fw-bold">10. Evaluación de Resultados</h3>
+                </div>
+            </a>
+        </div>
+    </div>
+
+    <footer class="text-white mt-5">
+        <small>Desarrollado con Django • Pandas • Matplotlib • Dataset NSL-KDD • 2025</small>
+    </footer>
+
+</div>
+
+</body>
+</html>
